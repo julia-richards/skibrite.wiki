@@ -15,15 +15,14 @@
 | id             | integer     | not null, primary key |
 | name           | string      | not null   |
 | region         | string      | not null   |
-| states         | string      |          |
+| state          | string      |          |
 | lat            | bigInt      |          |
 | long           | bigInt      |          |
 | distance       | string      |          |
-| year           | integer     | not null |
 | startsAt       | dateTime    | not null |
 | endsAt         | dateTime    |  not null |
+| capacity       | integer     |  not null |
 | categoryId     | integer     |  not null, fk, Category.id |
-| capacity       | string      |  fk, playlistId |
 
 
 ## Tickets
@@ -34,11 +33,11 @@
 | eventId        | integer     | not null, fk Event.id   |
 
 
-## Categories
+## Event Categories
 | Column Name    | Data Type   | Details |
 | ---------------| ----------- |---------
 | id             | integer     | not null, primary key  |
-| categoryName   | string      |   |
+| name           | string      |   |
 
 
 

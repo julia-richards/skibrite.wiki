@@ -18,7 +18,7 @@
 | state          | string      |          |
 | lat            | bigInt      |          |
 | long           | bigInt      |          |
-| distance       | string      |          |
+| distance       | float       |          |
 | startsAt       | dateTime    | not null |
 | endsAt         | dateTime    |  not null |
 | capacity       | integer     |  not null |

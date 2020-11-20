@@ -16,7 +16,8 @@
 | name           | string      | not null   |
 | region         | string      | not null   |
 | states         | string      |          |
-| location       | string      |          |
+| lat            | bigInt      |          |
+| long           | bigInt      |          |
 | distance       | string      |          |
 | year           | integer     | not null |
 | startsAt       | dateTime    | not null |

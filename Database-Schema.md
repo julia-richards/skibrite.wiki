@@ -18,11 +18,10 @@
 | states         | string      |          |
 | location       | string      |          |
 | distance       | string      |          |
-| eventType      | string      |  |
 | year           | integer     | not null |
-| startDate      | date        | not null |
-| endDate        | date        |  not null |
-| category       | integer     |  not null, fk, Category.id |
+| startsAt       | dateTime    | not null |
+| endsAt         | dateTime    |  not null |
+| categoryId     | integer     |  not null, fk, Category.id |
 | capacity       | string      |  fk, playlistId |
 
 

@@ -16,8 +16,8 @@
 | name           | string      | not null   |
 | region         | string      | not null   |
 | state          | string      |          |
-| lat            | bigInt      |          |
-| long           | bigInt      |          |
+| lat            | numeric     |          |
+| long           | numeric     |          |
 | distance       | float       |          |
 | startsAt       | dateTime    | not null |
 | endsAt         | dateTime    |  not null |
@@ -30,6 +30,7 @@
 | ---------------| ----------- |---------
 | id             | integer     | not null, primary key |
 | price          | string      | not null   |
+| userId         | integer     | not null, fk User.id   |
 | eventId        | integer     | not null, fk Event.id   |
 
 

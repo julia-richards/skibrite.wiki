@@ -9,13 +9,13 @@ List of Minimum Viable Product for the SkiBrite website.
 - Users can't use certain features without logging in (e.g. registering for events)
 
 ## 3. Events
-- Event name, dates/times, hosting location/club, and description will be displayed
-- Users can view the number of tickets available and link to tickets
-
+- Event name, dates/times, location, and description will be displayed
+- Users can view the link to the host website if applicable
 
 ## 4. Tickets
-- Each event have an associated number of tickets
-- Users can join events by 'purchasing' a ticket
+- Users can join events by 'adding' a ticket
+- Users can view all of their tickets
+- User can remove tickets for an event
 
 
 ## 5. Categories
